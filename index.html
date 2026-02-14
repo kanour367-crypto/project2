@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Interactive Dashboard</title>
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+
+<nav>
+    <h2>Dashboard</h2>
+    <button id="themeToggle">Toggle Theme</button>
+</nav>
+
+<header class="hero">
+    <h1>Welcome to Your Dashboard</h1>
+    <p>Interactive widgets, smooth animations, and clean UI.</p>
+</header>
+
+<section class="cards">
+    <div class="card" id="clockCard">
+        <h3>Live Clock</h3>
+        <p id="clock">--:--:--</p>
+    </div>
+
+    <div class="card expandable">
+        <h3>More Info</h3>
+        <p class="hidden">This dashboard is fully interactive using only HTML, CSS, and JavaScript.</p>
+    </div>
+
+    <div class="card" id="colorCard">
+        <h3>Random Color</h3>
+        <button id="colorBtn">Generate</button>
+        <p id="colorValue">#FFFFFF</p>
+    </div>
+</section>
+
+<script src="./assets/js/script.js"></script>
+</body>
+</html>

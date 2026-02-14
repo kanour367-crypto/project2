@@ -1,0 +1,74 @@
+:root {
+    --bg: #f5f5f5;
+    --text: #222;
+    --card: white;
+}
+
+body.dark {
+    --bg: #1a1a1a;
+    --text: #eee;
+    --card: #2a2a2a;
+}
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    transition: 0.3s;
+}
+
+nav {
+    background: var(--card);
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: var(--card);
+    width: 250px;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.expandable .hidden {
+    display: none;
+    margin-top: 10px;
+}
+
+.expandable.active .hidden {
+    display: block;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #4b79a1;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
